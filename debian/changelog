@@ -1,4 +1,4 @@
-budgie-display-configurator (0.0.1) experimental; urgency=medium
+budgie-display-configurator (0.0.1-1) experimental; urgency=medium
 
   * Initial Release (Closes: #1120917)
 
