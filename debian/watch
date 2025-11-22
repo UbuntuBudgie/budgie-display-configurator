@@ -1,0 +1,4 @@
+Version: 5
+
+Source: https://forge.moderndesktop.dev/BuddiesOfBudgie/budgie-display-configurator/tags
+Matching-Pattern: .*/@ANY_VERSION@@ARCHIVE_EXT@
